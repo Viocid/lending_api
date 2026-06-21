@@ -1,0 +1,10 @@
+fastapi==0.115.6
+SQLAlchemy==2.0.36
+alembic==1.14.0
+aiosqlite==0.20.0
+asyncpg==0.30.0
+httpx==0.28.1
+pydantic[email]==2.10.4
+pydantic-extra-types[phonenumbers]==2.10.6
+pydantic-settings==2.7.1
+uvicorn[standard]==0.34.0
